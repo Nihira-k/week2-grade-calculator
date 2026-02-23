@@ -1,0 +1,16 @@
+==================================================
+      STUDENT GRADE CALCULATOR
+==================================================
+Enter number of students: 2
+
+--- Student 1 ---
+Enter student name: hinu
+Math: 77
+Science: 87
+English: 90
+
+--- Student 2 ---
+Enter student name: raju
+Math: 72
+Science: 68
+English: 89
